@@ -7,6 +7,14 @@
 
 Hands-on, workflow-driven GitHub Skills course for developing with AI-powered code suggestions using GitHub Copilot and Visual Studio Code.
 
+<p align="center"><img src="assets/quickstart-demo.svg" alt="GitHub Copilot Course Quickstart" width="760" /></p>
+
+## 1-Line Quick Start
+
+```bash
+gh codespace create -r tranhoangtu-it/github-copilot-course
+```
+
 ## What You'll Learn
 
 - Configuring a prebuilt development container (`.devcontainer`) with GitHub Copilot inside GitHub Codespaces and VS Code

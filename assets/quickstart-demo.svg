@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" role="img" aria-label="GitHub Copilot Course 4-Step Quickstart">
+  <defs>
+    <linearGradient id="bg-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="accent-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="100%" stop-color="#a371f7" />
+    </linearGradient>
+  </defs>
+  <rect width="760" height="230" rx="14" fill="url(#bg-g)" stroke="#30363d" stroke-width="1.5" />
+  <circle cx="24" cy="22" r="5" fill="#ff5f56" />
+  <circle cx="42" cy="22" r="5" fill="#ffbd2e" />
+  <circle cx="60" cy="22" r="5" fill="#27c93f" />
+  <text x="80" y="26" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">github-copilot-course — interactive codespaces &amp; vs code workflow</text>
+
+  <rect x="24" y="44" width="712" height="42" rx="8" fill="#010409" stroke="#30363d" />
+  <text x="40" y="70" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">$</text>
+  <text x="58" y="70" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">gh codespace create -r tranhoangtu-it/github-copilot-course</text>
+
+  <g transform="translate(24, 104)" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <rect x="0" y="0" width="166" height="96" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="1.2" />
+    <text x="14" y="24" fill="#58a6ff" font-size="12" font-weight="700">STEP 1</text>
+    <text x="14" y="46" fill="#f0f6fc" font-size="14" font-weight="600">Copilot Setup</text>
+    <text x="14" y="68" fill="#8b949e" font-size="11.5">.devcontainer +</text>
+    <text x="14" y="83" fill="#8b949e" font-size="11.5">Codespaces IDE</text>
+
+    <path d="M170 48 L182 48" stroke="url(#accent-g)" stroke-width="2" />
+
+    <rect x="182" y="0" width="166" height="96" rx="10" fill="#161b22" stroke="#30363d" />
+    <text x="196" y="24" fill="#79c0ff" font-size="12" font-weight="700">STEP 2</text>
+    <text x="196" y="46" fill="#f0f6fc" font-size="14" font-weight="600">Inline JS Skills</text>
+    <text x="196" y="68" fill="#8b949e" font-size="11.5">Prompt context &amp;</text>
+    <text x="196" y="83" fill="#8b949e" font-size="11.5">live completions</text>
+
+    <path d="M352 48 L364 48" stroke="url(#accent-g)" stroke-width="2" />
+
+    <rect x="364" y="0" width="166" height="96" rx="10" fill="#161b22" stroke="#30363d" />
+    <text x="378" y="24" fill="#d2a8ff" font-size="12" font-weight="700">STEP 3</text>
+    <text x="378" y="46" fill="#f0f6fc" font-size="14" font-weight="600">Copilot Hub</text>
+    <text x="378" y="68" fill="#8b949e" font-size="11.5">Compare multiple</text>
+    <text x="378" y="83" fill="#8b949e" font-size="11.5">synthesized paths</text>
+
+    <path d="M534 48 L546 48" stroke="url(#accent-g)" stroke-width="2" />
+
+    <rect x="546" y="0" width="166" height="96" rx="10" fill="#161b22" stroke="#a371f7" stroke-width="1.2" />
+    <text x="560" y="24" fill="#a371f7" font-size="12" font-weight="700">STEP 4</text>
+    <text x="560" y="46" fill="#f0f6fc" font-size="14" font-weight="600">Comment Driven</text>
+    <text x="560" y="68" fill="#8b949e" font-size="11.5">Natural-language</text>
+    <text x="560" y="83" fill="#8b949e" font-size="11.5">spec grading CI</text>
+  </g>
+</svg>
